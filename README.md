@@ -86,11 +86,6 @@ Each map, its data, and how I made it are on the
       <code>Python</code> <code>ArcPy</code>
     </td>
     <td width="33%" valign="top">
-      <a href="https://github.com/buschbrian/arcgis-arcade-expression-library"><b>Arcade Expression Library</b></a><br>
-      <sub>Reusable Arcade for ArcGIS Online, Pro, Field Maps, and Dashboards.</sub><br>
-      <code>Arcade</code>
-    </td>
-    <td width="33%" valign="top">
       <a href="https://github.com/buschbrian/claudex-loop"><b>claudex-loop</b></a><br>
       <sub>A Claude Code skill where two models review a plan, then build and inspect each other's work.</sub><br>
       <code>Python</code>
